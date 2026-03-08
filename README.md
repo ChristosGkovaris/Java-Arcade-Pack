@@ -129,10 +129,7 @@ Each project was designed to:
 
 ## LICENSE
 
-This project was developed as part of the  
-**MYY205 – Programming II** course at the University of Ioannina.
-
-Final implementation by the project creators.
+Part of this project was created for educational purposes (MYY205 - OOP Techniques) and can be freely modified or extended.
 
 ---
 
